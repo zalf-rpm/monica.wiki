@@ -58,7 +58,7 @@ Currently the following procedure is being applied.
 
 Name of parameter | Unit | Default value | Description
 ----------------- | ---- | ------------- | -----------
-**rcp** | | "rcp85" | available in MONICA are "rcp26", "rcp45", "rcp60" and "rcp85"
+**rcp** | | "rcp85" | Available in MONICA are "rcp26", "rcp45", "rcp60" and "rcp85". In MONICA versions > 3.6.43 the value can also just be 8.5 or 85 (a number).
 **Albedo** | | 0.23 | 
 **AtmosphericCO2** | ppm | 0.0 | Atmospheric CO<sub>2</sub> concentration
 **AtmosphericCO2s** | ppm | unset | example value: {"1991": 360, "1992": 370, "1993": 380}
