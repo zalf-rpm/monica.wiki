@@ -52,12 +52,13 @@ Currently the following procedure is being applied.
 
 1. Check if **co2** or **o3** field is present in daily climate data. If so use the supplied values!
 2. If the parameter **AtmosphericCO2s** (**AtmosphericO3s**) is set to an JSON object of "year" to "CO2 value" mappings. Then use these yearly values.
-3. If the parameter **AtmosphericCO2** (**AtmosphericCO2**) is set to 0 or is negative. Let **MONICA** calculate the CO2 concentration depending on the year.
+3. If the parameter **AtmosphericCO2** (**AtmosphericCO2**) is set to 0 or is negative. Let **MONICA** calculate the CO2 concentration depending on the year, then the value of the **rcp** key is used to determine which RCP to use either 2.6, 4.5, 6.0 or 8.5. By default, if rcp is not set or set wrongly RCP 8.5 is used.
 4. If none of the points 1.-3. is true, use the value of **AtmosphericCO2** (**AtmosphericO3**) for the whole simulation.
 
 
 Name of parameter | Unit | Default value | Description
 ----------------- | ---- | ------------- | -----------
+**rcp** | | "rcp85" | available in MONICA are "rcp26", "rcp45", "rcp60" and "rcp85"
 **Albedo** | | 0.23 | 
 **AtmosphericCO2** | ppm | 0.0 | Atmospheric CO<sub>2</sub> concentration
 **AtmosphericCO2s** | ppm | unset | example value: {"1991": 360, "1992": 370, "1993": 380}
