@@ -455,6 +455,7 @@ Transpiration | | | mm |
 GrainN | | | kg ha-1 | get_FruitBiomassNContent
 Fc | L | | m3 m-3 | field capacity
 Pwp | L | | m3 m-3 | permanent wilting point
+Sat | L | | m3 m-3 | soil pore volume / saturation
 Nresid | | | kg N ha-1 | Nitrogen content in crop residues
 Sand | L | | kg kg-1 | Soil sand content
 Clay | L | | kg kg-1 | Soil clay conten
