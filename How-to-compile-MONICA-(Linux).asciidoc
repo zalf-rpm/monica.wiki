@@ -29,7 +29,7 @@
 
 * checkout vcpkg for dependent libs, but use the tagged version found in the vcpkg_tag.txt file in the root of the MONICA repository
 
-  git clone -b 2024.09.30 https://github.com/Microsoft/vcpkg.git
+  git clone -b 2025.10.17 https://github.com/Microsoft/vcpkg.git
 
 * build vcpkg
   
