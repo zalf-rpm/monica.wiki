@@ -10,7 +10,7 @@ This Wiki contains information about the software development of MONICA as well 
 
 ### Dokumentation
 
-The documentation of the MONICA processes can be found in our GitLab repository. [MONICA documentation](https://gitlab.com/zalf-rpm/monica-docs/blob/master/Readme.md)
+The documentation of the MONICA processes can be found [here](https://zalf-rpm.github.io/monica-documentation/) but is still work in progress. In our GitLab repository [MONICA documentation](https://gitlab.com/zalf-rpm/monica-docs/blob/master/Readme.md) you can find for the time being an older version of that documentation.
 
 ### Mailing list
 
