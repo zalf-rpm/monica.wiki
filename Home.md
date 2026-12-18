@@ -1,45 +1,34 @@
-# MONICA - The Model for Nitrogen and Carbon in Agro-ecosystems
+# MONICA – MOdel of Nitrogen and Carbon dynamics in Agro-ecosystems
 
-MONICA is a dynamic, process-based simulation model which describes transport and bio-chemical turn-over of carbon, nitrogen and water in agro-ecosystems. On daily time steps the most important processes in soil and plant are modelled mechanistically. They are linked in such way that feed-back relations of the single processes are reproduced as close to nature as possible. MONICA works one dimensional and represents a space of 1 m² surface area and 2 m depth. 
+MONICA is a dynamic, process-based model of the water, carbon and nitrogen
+dynamics in soil and crops, simulated in daily time steps.
 
-The acronym MONICA is derived from „MOdel of Nitrogen and Carbon dynamics in Agro-ecosystems”.
+**This wiki is no longer maintained. All documentation is in the
+[MONICA documentation](https://zalf-rpm.github.io/monica-documentation/).**
 
-This Wiki contains information about the software development of MONICA as well as its use. 
+## Documentation
 
-## Getting help / helping
+- [MONICA documentation](https://zalf-rpm.github.io/monica-documentation/):
+  model, parameters, configuration and how to run MONICA (MONICA 4)
+- [Developers](https://zalf-rpm.github.io/monica-documentation/latest/developers/architecture/):
+  architecture and the components of the code
+- [Converting from MONICA 3](https://zalf-rpm.github.io/monica-documentation/latest/user_guide/configuration/converting_from_monica_3/)
+- [MONICA 3 documentation (3.7)](https://zalf-rpm.github.io/monica-documentation/3.7/):
+  the C++ version, including how to compile it
 
-### [Dokumentation](https://zalf-rpm.github.io/monica-documentation/)
+## Getting MONICA
 
-The documentation of the MONICA processes can be found [here](https://zalf-rpm.github.io/monica-documentation/) but is still work in progress. In our GitLab repository [MONICA documentation](https://gitlab.com/zalf-rpm/monica-docs/blob/master/Readme.md) you can find for the time being an older version of that documentation.
+- [Releases](https://github.com/zalf-rpm/monica/releases): packages for
+  Windows and Linux
+- [Docker Hub: zalfrpm/monica-cluster](https://hub.docker.com/r/zalfrpm/monica-cluster)
+- Branches: `main` is MONICA 4; `monica_cpp_legacy` is the C++ MONICA 3
+  (bug fixes only, last release
+  [3.7.5](https://github.com/zalf-rpm/monica/releases/tag/3.7.5.last_before_monica_4))
 
-### Mailing list
+## Help and contributing
 
-A mailing list for discussions and help regarding MONICA can be found in the [MONICA Google group](https://groups.google.com/forum/#!forum/zalf-rpm-monica). Everybody can read the list, but only accepted members of the group can post messages.
+- Bugs, questions and ideas: [GitHub issues](https://github.com/zalf-rpm/monica/issues)
+- Contributions: [pull requests](https://github.com/zalf-rpm/monica/pulls)
 
-### GitHub issues
-
-If you find bugs in MONICA, has improvement ideas or requests for enhancements, please use the [GitHub issue tracker](https://github.com/zalf-lsa/monica/issues).
-
-### helping / Pull requests
-
-If you'd like to help developing MONICA, fix bugs or offer improvements, please use the [GitHub Pull request](https://github.com/zalf-lsa/monica/pulls) mechanism.
-
-
-## History
-
-Some information about the different versions of MONICA can be found here [MONICA versions](wiki/Monica-versions).
-
-## Compile MONICA
-
-How to compile MONICA?[(Windows)](https://github.com/zalf-rpm/monica/wiki/How-to-compile-MONICA-(Windows)) / [(Linux)](https://github.com/zalf-rpm/monica/wiki/How-to-compile-MONICA-(Linux))
-
-## Use MONICA
-
-MONICA can be used in two broad ways, as a standalone commandline application and with scripts which will send jobs to a cloud of MONICA worker processes.
-
-How to "install" MONICA with the current zip version can be found [here](wiki/Installing-accessing-zip-version-of-MONICA-under-Windows).
-How to use MONICA as a standalone commandline application is described [here](wiki/How-to-run-standalone-CMD-MONICA). 
-
-To find a description of how to use MONICA on high performance computers or with multiple machines look [here](wiki/How-to-run-HPC-MONICA). Basic information of how MONICA works is assumed in the HPC use case description.
-
-In order to use **MONICA** you have to understand it's configuration file format. This documenation you can find [here](wiki/monica_config_index).
+The old wiki pages (MONICA 3) are in the wiki's history and in the
+[archive of the documentation repository](https://github.com/zalf-rpm/monica-documentation/tree/master/archive/wiki_archive).
